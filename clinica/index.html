@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Agendador Saúde</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Agendador Saúde</h1>
+    <nav>
+      <button id="btn-login">Entrar</button>
+      <button id="btn-register">Registrar</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Agende sua consulta</h2>
+      <form id="appointment-form">
+        <label>Nome completo<br><input name="patientName" required></label>
+        <label>CPF<br><input name="cpf" required></label>
+        <label>Especialidade<br>
+          <select name="specialty" id="specialty"></select>
+        </label>
+        <label>Médico<br>
+          <select name="doctorId" id="doctor"></select>
+        </label>
+        <label>Tipo de consulta<br>
+          <select name="type" id="type"></select>
+        </label>
+        <label>Data e Hora<br><input type="datetime-local" name="datetime" required></label>
+
+        <label>
+          Deseja salvar seus dados para agilizar futuros agendamentos?
+          <input type="checkbox" name="saveProfile">
+        </label>
+
+        <button type="submit">Agendar</button>
+      </form>
+    </section>
+
+    <section class="card" id="patient-portal">
+      <h2>Portal do paciente</h2>
+      <div id="portal-content">Carregando...</div>
+    </section>
+
+    <section class="card" id="queue-widget">
+      <h2>Tempo de espera (fila)</h2>
+      <div id="queue-info">Nenhuma informação disponível</div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2025 Agendador Saúde - Protótipo</footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
